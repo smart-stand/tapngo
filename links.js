@@ -20,7 +20,7 @@ window.TAPNGO_REDIRECTS = {
   "018": "https://smart-stand.github.io/cash1/",
   "019": "https://ipn.eg/S/salem.0mara/instapay/5ZWuUq",
   "020": "",
-  "021": "",
+  "021": "https://ipn.eg/S/muhammadnazih/instapay/7mqEdV",
   "022": "https://ipn.eg/S/moza5454/instapay/2HI0eP",
   "023": "https://ipn.eg/S/mohammedtareek252000/instapay/4GinJQ",
   "024": "",
