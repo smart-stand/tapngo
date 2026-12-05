@@ -66,7 +66,7 @@ window.TAPNGO_REDIRECTS = {
   "064": "https://smart-stand.github.io/cash4/",
   "065": "http://vf.eg/vfcash?id=mt&qrId=MUlfCL",
   "066": "https://smart-stand.github.io/cash3/",
-  "067": "",
+  "067": "https://smart-stand.github.io/cash9/",
   "068": "https://smart-stand.github.io/cash4/",
   "069": "https://www.tiktok.com/@m1.phone?_r=1&_t=ZS-9Bqnej8njZF",
   "070": "https://smart-stand.github.io/Elafrah/",
