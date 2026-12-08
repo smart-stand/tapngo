@@ -41,7 +41,7 @@ window.TAPNGO_REDIRECTS = {
   "039": "",
   "040": "",
   "041": "",
-  "042": "",
+  "042": "https://search.google.com/local/writereview?placeid=ChIJrd24eQBHWBQRb1v8Ko3gl-c",
   "043": "https://search.google.com/local/writereview?placeid=ChIJyZlrGsSHUhQR2ZS-R4exN3c",
   "044": "https://search.google.com/local/writereview?placeid=ChIJgd_aQBSHUhQR2dIwSNJLr4E",
   "045": "https://search.google.com/local/writereview?placeid=ChIJ2Zs01auHUhQRQTinNxAQoXc",
