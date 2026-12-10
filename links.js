@@ -38,7 +38,7 @@ window.TAPNGO_REDIRECTS = {
   "036": "https://g.page/r/CZz5iDdGR4VpEBM/review",
   "037": "",
   "038": "",
-  "039": "",
+  "039": "https://search.google.com/local/writereview?placeid=ChIJnWSBd9BXWBQR3u62ewrAqXU",
   "040": "",
   "041": "",
   "042": "https://search.google.com/local/writereview?placeid=ChIJrd24eQBHWBQRb1v8Ko3gl-c",
