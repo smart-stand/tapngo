@@ -77,7 +77,7 @@ window.TAPNGO_REDIRECTS = {
   "075": "",
   "076": "",
   "077": "",
-  "078": "",
+  "078": "https://search.google.com/local/writereview?placeid=ChIJXedv-sXF9RQRVZEKo4dbjC4",
   "079": "",
   "080": "",
   "081": "",
