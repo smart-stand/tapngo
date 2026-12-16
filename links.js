@@ -87,7 +87,7 @@ window.TAPNGO_REDIRECTS = {
   "085": "",
   "086": "",
   "087": "",
-  "088": "",
+  "088": "https://ipn.eg/S/mogamedelgazzar12/instapay/1BSoWY",
   "089": "",
   "090": "",
   "091": "",
