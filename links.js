@@ -40,7 +40,7 @@ window.TAPNGO_REDIRECTS = {
   "038": "https://search.google.com/local/writereview?placeid=ChIJ3ybiWbEVWBQRdyJ-NaE0sj0",
   "039": "https://search.google.com/local/writereview?placeid=ChIJnWSBd9BXWBQR3u62ewrAqXU",
   "040": "",
-  "041": "",
+  "041": "https://search.google.com/local/writereview?placeid=ChIJb_0kkOA5WBQRseI-XKYNPqg",
   "042": "https://search.google.com/local/writereview?placeid=ChIJrd24eQBHWBQRb1v8Ko3gl-c",
   "043": "https://search.google.com/local/writereview?placeid=ChIJyZlrGsSHUhQR2ZS-R4exN3c",
   "044": "https://search.google.com/local/writereview?placeid=ChIJgd_aQBSHUhQR2dIwSNJLr4E",
