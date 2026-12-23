@@ -92,7 +92,7 @@ window.TAPNGO_REDIRECTS = {
   "090": "",
   "091": "",
   "092": "",
-  "093": "",
+  "093": "https://search.google.com/local/writereview?placeid=ChIJZeabkIpXWBQRt-Minovun60",
   "094": "",
   "095": "",
   "096": "",
