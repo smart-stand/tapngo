@@ -14,7 +14,7 @@ window.TAPNGO_REDIRECTS = {
   "012": "",
   "013": "",
   "014": "",
-  "015": "",
+  "015": "https://search.google.com/local/writereview?placeid=ChIJo9oMVPDD9RQRJbKnYckDx1E",
   "016": "https://search.google.com/local/writereview?placeid=ChIJ2Zs01auHUhQRQTinNxAQoXc",
   "017": "https://ipn.eg/S/ahmedsaidelemam/instapay/9102Zy",
   "018": "https://smart-stand.github.io/cash1/",
