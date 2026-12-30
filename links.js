@@ -90,7 +90,7 @@ window.TAPNGO_REDIRECTS = {
   "088": "https://ipn.eg/S/mogamedelgazzar12/instapay/1BSoWY",
   "089": "",
   "090": "https://search.google.com/local/writereview?placeid=ChIJO8lcok9FWBQRJwDGBKcgZSc",
-  "091": "",
+  "091": "https://search.google.com/local/writereview?placeid=ChIJLUgI6KJFWBQRDWATor__WRI",
   "092": "",
   "093": "https://search.google.com/local/writereview?placeid=ChIJZeabkIpXWBQRt-Minovun60",
   "094": "https://ipn.eg/S/ahmad.maher.sayed/instapay/1gmG3A",
