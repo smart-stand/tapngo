@@ -89,7 +89,7 @@ window.TAPNGO_REDIRECTS = {
   "087": "",
   "088": "https://ipn.eg/S/mogamedelgazzar12/instapay/1BSoWY",
   "089": "",
-  "090": "",
+  "090": "https://search.google.com/local/writereview?placeid=ChIJO8lcok9FWBQRJwDGBKcgZSc",
   "091": "",
   "092": "",
   "093": "https://search.google.com/local/writereview?placeid=ChIJZeabkIpXWBQRt-Minovun60",
