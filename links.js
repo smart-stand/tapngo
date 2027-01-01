@@ -99,7 +99,7 @@ window.TAPNGO_REDIRECTS = {
   "097": "",
   "098": "",
   "099": "",
-  "100": "",
+  "100": "https://search.google.com/local/writereview?placeid=ChIJNXb7KiYVWBQR8N945jgS0BQ",
   "101": "https://search.google.com/local/writereview?placeid=ChIJiQn-Va49WBQRax8ZU6hWQJg",
   "102": "",
   "103": "",
