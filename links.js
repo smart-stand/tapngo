@@ -95,7 +95,7 @@ window.TAPNGO_REDIRECTS = {
   "093": "https://search.google.com/local/writereview?placeid=ChIJZeabkIpXWBQRt-Minovun60",
   "094": "https://ipn.eg/S/ahmad.maher.sayed/instapay/1gmG3A",
   "095": "",
-  "096": "",
+  "096": "https://ipn.eg/S/hebasavings1978/instapay/9mJPkI",
   "097": "",
   "098": "",
   "099": "",
